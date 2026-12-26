@@ -31,6 +31,9 @@
   .astnote b { color:var(--txt); } .astnote a { color:var(--accent); font-weight:600; }
   .bar { height:14px; background:#1d2433; border-radius:8px; overflow:hidden; margin:22px auto; max-width:680px; }
   .bar > div { height:100%; background:linear-gradient(90deg,#4dd4ac,#3aa6ff); width:0; transition:width .6s; }
+  @media (prefers-reduced-motion: reduce) {
+    .bar > div { transition: none; }
+  }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; margin:26px 0; }
   .cc { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
   .cc .flag { font-size:22px; }
